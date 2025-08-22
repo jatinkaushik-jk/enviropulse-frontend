@@ -1,8 +1,65 @@
-# React + Vite
+# EnviroPulse Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+EnviroPulse is a modern web application focused on delivering real-time environmental data and insights. This repository contains the frontend codebase, built with a focus on performance, accessibility, and user experience.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Live environmental data visualization
+- Interactive dashboards and charts
+- Responsive and mobile-friendly design
+- Seamless integration with backend APIs
+- User authentication and personalized settings
+
+## Tech Stack
+
+- **Framework:** React.js
+- **Styling:** CSS Modules / Tailwind CSS (customize as per your stack)
+- **State Management:** Redux / Context API
+- **Data Visualization:** Chart.js / D3.js
+- **API Communication:** Axios / Fetch API
+
+## Getting Started
+
+1. **Clone the repository:**
+    ```bash
+    git clone https://github.com/jatinkaushik-jk/enviropulse-frontend.git
+    cd enviropulse-frontend
+    ```
+
+2. **Install dependencies:**
+    ```bash
+    npm install
+    ```
+
+3. **Start the development server:**
+    ```bash
+    npm run dev
+    ```
+
+4. **Build for production:**
+    ```bash
+    npm run build
+    ```
+
+## Folder Structure
+
+```
+src/
+  components/
+  pages/
+  services/
+  assets/
+  styles/
+```
+
+## Contributing
+
+Contributions are welcome! Please open issues or submit pull requests for improvements and bug fixes.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+---
+
+*Empowering communities with actionable environmental insights.*

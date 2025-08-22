@@ -10,7 +10,7 @@ export const WeatherProvider = ({ children }) => {
     const [longitude, setLongitude] = useState('');
     const { location } = useContext(LocationContext);
 
-    const API_KEY = '8befb2a98c934e0e92150852242707'; // For Weather details
+    const API_KEY = import.meta.env.VITE_OPEN_WEATHER_API_KEY; // For Weather details
 
     useEffect(() => {
         if (location.latitude) {
@@ -24,8 +24,8 @@ export const WeatherProvider = ({ children }) => {
         if (!latitude || !longitude) return;
 
         const date = new Date();
-        const weatherUrl = `notRun http://api.weatherapi.com/v1/current.json?key=${API_KEY}&q=${latitude},${longitude}&aqi=yes`;
-        const astroUrl = `notRun http://api.weatherapi.com/v1/astronomy.json?key=${API_KEY}&q=${latitude},${longitude}&dt=${date.getFullYear()}-${date.getMonth() + 1}-${date.getDate()}`;
+        const weatherUrl = `http://api.weatherapi.com/v1/current.json?key=${API_KEY}&q=${latitude},${longitude}&aqi=yes`;
+        const astroUrl = `http://api.weatherapi.com/v1/astronomy.json?key=${API_KEY}&q=${latitude},${longitude}&dt=${date.getFullYear()}-${date.getMonth() + 1}-${date.getDate()}`;
         const options = { method: 'GET' };
 
         const fetchWeather = async () => {
